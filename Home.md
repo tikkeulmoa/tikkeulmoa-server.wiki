@@ -3,20 +3,20 @@ Tikkeulmoa API
 ### API
 
 - **회원**
-  - [로그인]()
+  - [로그인](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 - **모임**
-  - [모임 생성]()
-  - [모임 리스트]()
-  - [모임 정보]()
-  - [모임원 초대]()
-  - [모임원 리스트]()
+  - [모임 생성](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임생성)
+  - [모임 리스트](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임리스트)
+  - [모임 정보](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임정보)
+  - [모임원 초대](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임원초대)
+  - [모임원 리스트](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임원리스트)
 
 - **입출금**
-  - [입금]()
-  - [출금]()
-  - [입/출금 내역조회]()
+  - [입금](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/입금)
+  - [출금](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/출금)
+  - [입/출금 내역조회](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/내역조회)
 
 - **커뮤니티**
-  - [글쓰기]()
-  - [글목록]()
+  - [글쓰기](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/글쓰기)
+  - [글목록](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/글목록)
