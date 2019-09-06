@@ -8,6 +8,7 @@
   - [모임 정보](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임정보)
   - [모임원 추가](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임원추가)
   - [모임원 리스트](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임원리스트)
+  - [커뮤니티 유무](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/커뮤니티유무)
 
 - 입출금
   - [입금](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/입금)
