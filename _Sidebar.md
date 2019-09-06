@@ -1,5 +1,6 @@
 - 회원
   - [로그인](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+  - [회원정보](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/회원정보)
 
 - 모임
   - [모임 생성](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임생성)
