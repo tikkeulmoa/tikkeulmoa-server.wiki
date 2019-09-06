@@ -14,5 +14,6 @@
   - [입/출금 내역조회](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/내역조회)
 
 - 커뮤니티
+  - [커뮤니티생성](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/커뮤니티생성)
   - [글쓰기](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/글쓰기)
   - [글목록](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/글목록)
