@@ -3,7 +3,7 @@
   - [회원정보](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/회원정보)
 
 - 모임
-  - [모임 생성](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임생성)
+  - [모임 생성](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임생성(통장개설))
   - [모임 리스트](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임리스트)
   - [모임 정보](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임정보)
   - [모임원 초대](https://github.com/tikkeulmoa/tikkeulmoa-server/wiki/모임원초대)
